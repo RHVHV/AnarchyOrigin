@@ -11,4 +11,5 @@ IP: mc.anarchyorigin.ru
 Только Java Edition
 
 
-© AnarchyOrigin 2026. Все права защищены.
+© AnarchyOrigin.
+2026. Все права защищены.
