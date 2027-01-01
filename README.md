@@ -12,4 +12,4 @@ IP: mc.anarchyorigin.com
 
 
 © AnarchyOrigin.
-2026. Все права защищены.
+2026-2027. Все права защищены.
